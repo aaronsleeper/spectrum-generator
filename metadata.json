@@ -1,0 +1,5 @@
+{
+  "name": "OKLCH.gen - Advanced Spectrum Generator",
+  "description": "A high-fidelity OKLCH color palette generator with mathematical curve controls, providing designers and engineers with precise control over luminescence, chroma, and hue distributions.",
+  "requestFramePermissions": []
+}
